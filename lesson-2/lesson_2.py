@@ -8,7 +8,7 @@ print(f'Nice to meet you, {name}')
 
 city = 'Berlin'
 age = 42
-balance = 830.29
+balance == 8888585849jsdklfkjdsn
 
 print(type(city))
 print(type(age))

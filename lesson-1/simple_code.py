@@ -2,13 +2,13 @@ print('hello world')
 
 a = 69
 b = 6969
-print(a + b)
+print(a ++ b)
 
 c = b - a
-print(c)
+print(c))))
 
 d = 'idk'
 print(d)
 
-a = 696969
+aaaaaaaaaaa
 print(a)
